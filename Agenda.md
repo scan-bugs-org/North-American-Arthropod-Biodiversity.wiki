@@ -16,9 +16,11 @@ Applying traits at genus level for paper and/or longer-term resource. (Katja)
 Use of Mendeley vs EndNote
 
 Agenda Nov 5, 2019
+
 Need to update collections and will download final set by first week in December Still contemplating options, key recent review papers are in Biodiversity_NA_2020EndNote_PDFsRecent Reviews E.g., Data imputation, random and/or relative assignment of records?
 
 Primary goal still to provide useful insightful, comprehensive review Longer term goal to set up framework for multiple publications To do list Provide family list and assign ecological functions to each family Identify methods for some basic queries (e.g., compare with global names list
 
 Agenda Oct 29, 2019
+
 Four areas of the review; 1) Data quality-quantity, 2) Expected vs Observed for major taxa &amp; ecological groups, 3) Spatial coverage, and 4) Temporal coverage. 1-2 figures (can be multi pane) for each of the four sections and 1-2 supplemental tables if needed for each section. Strongly suggest that as we gather publications and thoughts, we consider additional papers. Each of these four sections could become their own paper and there questions or groups (e.g., Odonates [see examples below], Bees) will arise that have enough critical mass to warrant a dedicated publication. Anthony and I talked about also targeting two areas that would be highly relevant to GCI, the Arctic (permafrost conversion) and Carribean-SE US (Hurricanes as climate change extreme events). But neither can really be developed. Maybe emphasize Arctic in spatial map figure and maybe just present number for Carribean (Carribean is particularly devoid of records to document impacts). Right now we will not include Carribean and not focus on Arctic
