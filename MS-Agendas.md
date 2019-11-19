@@ -1,8 +1,24 @@
+### Agenda Nov 18, 2019
+
+1. Propose a focus on specimens, excluding observational and image voucher data except for discussion 
+2. Propose to move meetings to Thursdays at 11:30 EST.  
+3. Review taxonomies
+4. Compare and contrast incompleteness and completeness indices and any other approach. (focus on Thursday)
+5. Overall question of data adequacy (quantity and quality) and the first description of North American arthropod 
+   biodiversity.
+     A. Bottom up view by characterizing number of species occurrences (5, 30, 100, 1000, 2000) then genus, family order?, 
+        class?, ecological groups prior to 1980, after 1980
+     B. Species richness distributed across space (continent, countires? vegetation regions) and time (pre and post 1980) 
+        for arthropods, and lower taxonomic levels as well as ecological 
+        groups. 
+
+
+
 ### Agenda Nov 11, 2019
 Review of resources
 
 - Github for project management, DropBox for files, G-Drive as needed, Current model is start docs in G-Drive and 
-  final ones get shifted to DropBox (should we put csvs and summary sheets here?)
+  final ones get shifted to DropBox (should we put csvs and summary sheets here?) and organize and communicate on ideas in GitHub and put R-code.
 
 - Museum Review in DropBox for reference (i.e. what is already covered)
 -longer term resources (running list of traits, status of taxa, extension of Arthropod Collections Index). This also 
