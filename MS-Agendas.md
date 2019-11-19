@@ -8,11 +8,11 @@
    biodiversity.
      A. Bottom up view by characterizing number of species occurrences (5, 30, 100, 1000, 2000) then genus, family order?, 
         class?, ecological groups prior to 1980, after 1980
-     B. Species richness distributed across space (continent, countires? vegetation regions) and time (pre and post 1980) 
+     B. Species richness distributed across space (continent, countries? vegetation regions) and time (pre and post 1980) 
         for arthropods, and lower taxonomic levels as well as ecological 
         groups. 
 
-
+https://yale.zoom.us/recording/share/_HBg-KQHvfIFIhohUrlkbeALn1X3vFYXyzrogVG_V6SwIumekTziMw  
 
 ### Agenda Nov 11, 2019
 Review of resources
@@ -30,6 +30,8 @@ Adopt incompleteness index (II) from butterfly gap paper (not correlates). II ca
 Applying traits at genus level for paper and/or longer-term resource. (Katja)
 
 Use of Mendeley vs EndNote
+
+https://yale.zoom.us/recording/share/cpFtYCoNmcNJRpovqeQ5tbE5Ko1FYP5zpFoRrVN5_yqwIumekTziMw  
 
 ### Agenda Nov 5, 2019
 
