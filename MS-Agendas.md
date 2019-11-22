@@ -1,4 +1,9 @@
 ### Agenda Nov 18, 2019
+no agenda prepared but we mostly reviewed taxonomy data. 
+
+side note, interesting paper on Coleoptera https://www.pnas.org/content/early/2019/11/12/1909655116 
+
+### Agenda Nov 18, 2019
 
 1. Propose a focus on specimens, excluding observational and image voucher data except for discussion 
 2. Propose to move meetings to Thursdays at 11:30 EST.  
