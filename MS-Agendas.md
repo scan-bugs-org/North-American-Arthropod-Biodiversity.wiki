@@ -1,4 +1,4 @@
-### Agenda Nov 18, 2019
+### Agenda Jan 23, 2020
 1. Databased refreshed?  
      Can we screen compiled database through GBIF "OCCURRENCES PER ISSUES AND FLAGS"?
      How does Erica analyze timelines to determine trends in digitization lag + reduced collecting?
