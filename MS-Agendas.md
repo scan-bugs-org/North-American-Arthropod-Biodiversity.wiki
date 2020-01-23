@@ -1,4 +1,11 @@
 ### Agenda Nov 18, 2019
+1. Databased refreshed?  
+     Can we screen compiled database through GBIF "OCCURRENCES PER ISSUES AND FLAGS"?
+     How does Erica analyze timelines to determine trends in digitization lag + reduced collecting?
+2. Ecological codes in one spreadsheet
+    
+
+### Agenda Nov 18, 2019
 no agenda prepared but we mostly reviewed taxonomy data. 
 
 side note, interesting paper on Coleoptera https://www.pnas.org/content/early/2019/11/12/1909655116 
