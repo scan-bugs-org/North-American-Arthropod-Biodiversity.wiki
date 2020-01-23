@@ -5,7 +5,7 @@
 2. Ecological codes in one spreadsheet
     
 
-### Agenda Nov 18, 2019
+### Agenda Dec 19, 2019
 no agenda prepared but we mostly reviewed taxonomy data. 
 
 side note, interesting paper on Coleoptera https://www.pnas.org/content/early/2019/11/12/1909655116 
