@@ -2,7 +2,10 @@
 1. Databased refreshed?  
      Can we screen compiled database through GBIF "OCCURRENCES PER ISSUES AND FLAGS"?
      How does Erica analyze timelines to determine trends in digitization lag + reduced collecting?
+     Is GBIF raw data or GBIF annotated or both?
+     Need to match families from data download with taxon download
 2. Ecological codes in one spreadsheet
+
     
 
 ### Agenda Dec 19, 2019
