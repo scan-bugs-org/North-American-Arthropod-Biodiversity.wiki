@@ -1,3 +1,18 @@
+### Agenda Jan 28, 2020
+1. Database refresh & Taxon Data
+     A. Clean and Screen Occurrence database for basic statistics
+         1. keep arthropod only and remove dups (Lindsie already done?)
+         2. # georeferenced
+         3. # families, # species ID 
+     B. Taxon Database 
+         1. Remove species from taxon database - filter by family to exclude marine and NA extinct
+         2. Finalize ecological codes
+     C. Compare family-level numbers with taxon database 
+         1. # of species per family, 
+         2. match species names - how many match and how many do not
+     D. write scripts for ecological codes
+
+
 ### Agenda Jan 23, 2020
 1. Databased refreshed?  
      Can we screen compiled database through GBIF "OCCURRENCES PER ISSUES AND FLAGS"?
