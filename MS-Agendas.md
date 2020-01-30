@@ -13,7 +13,7 @@
          2. match species names - how many match and how many do not
           Ask GBIF if we access through API it seems to have outdated taxonomy, for example leps were last updated in 2012.  
           Going through the front end we seem to get updated taxonomy.  Can we have GBIF process our database for quality 
-           assessment. Katja says "They are total liars"
+           assessment. Katja says ""
      D. write scripts for ecological codes
 
 
