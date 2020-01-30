@@ -1,15 +1,19 @@
 ### Agenda Jan 28, 2020
 1. Database refresh & Taxon Data
      A. Clean and Screen Occurrence database for basic statistics
-         1. keep arthropod only and remove dups (Lindsie already done?)
-         2. # georeferenced
-         3. # families, # species ID 
+         1. keep arthropod only and remove dups (Lindsie already done)
+         2. Did we get all the data - compare by institution 
+         3. # georeferenced
+         4. # families, # species ID 
      B. Taxon Database 
          1. Remove species from taxon database - filter by family to exclude marine and NA extinct
          2. Finalize ecological codes
      C. Compare family-level numbers with taxon database 
          1. # of species per family, 
          2. match species names - how many match and how many do not
+          Ask GBIF if we access through API it seems to have outdated taxonomy, for example leps were last updated in 2012.  
+          Going through the front end we seem to get updated taxonomy.  Can we have GBIF process our database for quality 
+           assessment. Katja says "They are total liars"
      D. write scripts for ecological codes
 
 
