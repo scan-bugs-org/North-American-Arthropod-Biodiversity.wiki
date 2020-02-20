@@ -1,11 +1,14 @@
 Agenda Feb 20, 2020
-1. Screening database
+1. Screening database - Only specimen data, first get SCAN data and then GBIF and remove dups
    A. Summary Queries
       1. Exclude marine, extinct, non-arthropods
       2. Summarize by institution code 
-      3. Summarize by class, order, family
+      3. Summarize by class, order, family.  Resolve families by next week with GBIF taxonomy data
+         get number of records that do not have scientific names and how many do not have family names
       4. Summarize by country, state/province
-   B. Documenting steps as important as processing data.  A key goal is to lay the groundwork for future studies to more easily conduct queries.
+      5. How many total species? expecting about 110k species
+   B. Documenting steps is as important as processing data.  A key goal is to lay the groundwork for future studies to more easily conduct queries.
+   C. at the end create R markdown scripts to bring everything together
 
 
 
