@@ -1,3 +1,14 @@
+Agenda Feb 20, 2020
+1. Screening database
+   A. Summary Queries
+      1. Exclude marine, extinct, non-arthropods
+      2. Summarize by institution code 
+      3. Summarize by class, order, family
+      4. Summarize by country, state/province
+   B. Documenting steps as important as processing data.  A key goal is to lay the groundwork for future studies to more easily conduct queries.
+
+
+
 ### Agenda Jan 28, 2020
 1. Database refresh & Taxon Data
      A. Clean and Screen Occurrence database for basic statistics
