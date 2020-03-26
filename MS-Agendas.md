@@ -1,3 +1,13 @@
+Agenda March 26, 2020
+1. Compare taxa from backbone and database
+   A. All families matched
+   B. Need to resolve species synonyms and correct large sample size misspellings (e.g. caraidae)
+Neil, Katja and Nick are going to add to the feeding guilds spreadsheet
+Erica is going to provide a list of names that do not match
+Nick is going to add feeding guild codes and aquatic codes to syql database
+Lindsie is going to look into incompleteness analyses
+
+
 Agenda Feb 20, 2020
 1. Screening database - Only specimen data, first get SCAN data and then GBIF and remove dups
    A. Summary Queries
