@@ -1,3 +1,10 @@
+Agenda April 14 2020
+1. Continue cleaning up 
+    Combine GBIF directions and what Erica gives Nick to map synonyms 
+2. Review of incompleteness analyses
+     - extensions of incompleteness  - bee analyses present - future
+
+
 Agenda March 26, 2020
 1. Compare taxa from backbone and database
    A. All families matched
