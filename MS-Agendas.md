@@ -1,3 +1,19 @@
+Agenda May 7 2020
+1. 
+2. Timeline
+    May 14th - New query screened
+             - Phylum, Class incompleteness analyses for continent, countries, states
+             - regions defined and made available
+             - taxon-guild table complete
+    May 21   - New Outline
+             - Order and feeding guild incompleteness analyses for continent, countries, states and Phylum, Class Order 
+               family  and feeding guild incompleteness analyses for regions
+             - Intro, methods, figures
+             - discuss other analyses
+3. New query of GBIF-SCAN to include all records (
+4. Update on incompleteness analyses
+
+
 Agenda April 14 2020
 1. Continue cleaning up 
     Combine GBIF directions and what Erica gives Nick to map synonyms 
