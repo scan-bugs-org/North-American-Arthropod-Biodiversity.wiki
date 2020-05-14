@@ -1,3 +1,11 @@
+Agenda May 14 2020
+1. review protocol for final harvest of GBIF/SCAN data (Evin and Lindsie)
+2. resolve synonyms (Everyone)
+3. review of gap analyses status (Lindsie and Erica)
+4. comparing Conabio list with GBIF (Everyone)
+
+
+
 Agenda May 7 2020
 1. 
 2. Timeline
@@ -99,7 +107,7 @@ https://yale.zoom.us/recording/share/_HBg-KQHvfIFIhohUrlkbeALn1X3vFYXyzrogVG_V6S
 Review of resources
 
 - Github for project management, DropBox for files, G-Drive as needed, Current model is start docs in G-Drive and 
-  final ones get shifted to DropBox (should we put csvs and summary sheets here?) and organize and communicate on ideas in GitHub and put R-code.
+  final ones get shifted to DropBox (should we put csv's and summary sheets here?) and organize and communicate on ideas in GitHub and put R-code.
 
 - Museum Review in DropBox for reference (i.e. what is already covered)
 -longer term resources (running list of traits, status of taxa, extension of Arthropod Collections Index). This also 
