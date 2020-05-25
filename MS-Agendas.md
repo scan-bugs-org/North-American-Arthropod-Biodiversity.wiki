@@ -1,3 +1,19 @@
+Agenda May 21 2020
+1. Review incompleteness
+2.  If someone can point Nick to a .csv file containing all the records we want to join to the backbone (both georeferenced and not) that would be a great next step to test functionality.
+
+Any input on these synonyms would be helpful:
+old name > new name
+Drepressariidae > Gelechiidae
+Xenillidae > Liacaridae (see: https://link.springer.com/article/10.1134/S0013873819040183)
+Nilionidae > Tenebrionidae (see: https://www.tandfonline.com/doi/abs/10.1080/08912963.2010.527159)
+Erirhinidae > Brachyceridae
+
+Ethmiidae were split between at least two families - how would you like me to handle this (e.g., leave it alone or get the genera and move each one to its current family)?
+
+--
+
+
 Agenda May 14 2020
 1. review protocol for final harvest of GBIF/SCAN data (Evin and Lindsie)
 2. resolve synonyms (Everyone)
