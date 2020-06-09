@@ -1,3 +1,9 @@
+Agenda June 8, 2020
+
+1. get the friggin database done
+
+
+
 Agenda May 21 2020
 1. Review incompleteness
 2.  If someone can point Nick to a .csv file containing all the records we want to join to the backbone (both georeferenced and not) that would be a great next step to test functionality.
